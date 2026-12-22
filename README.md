@@ -12,7 +12,7 @@ MathAD-Lab explore la manière dont un environnement numérique peut aider un é
 
 **Essayer → Se tromper → Comprendre → Se corriger → Réinvestir → Progresser.**
 
-## Notre approche
+## Mon approche
 
 - Un moteur mathématique déterministe contrôle les résultats et les conditions de validité.
 - Une bibliothèque didactique structure les erreurs plausibles, les prérequis, les questions discriminantes et les aides.
@@ -21,7 +21,7 @@ MathAD-Lab explore la manière dont un environnement numérique peut aider un é
 
 La bibliothèque complète et les développements techniques restent pour le moment dans un laboratoire privé. Ce dépôt a vocation à partager la démarche, les protocoles, les résultats et des exemples sélectionnés, dans le respect des droits de diffusion.
 
-## État de la recherche — 14 décembre 2026
+## État de la recherche — décembre 2026
 
 Le projet est en phase expérimentale, sans données réelles d'élèves dans les essais IA. Les premiers résultats montrent qu'un modèle de raisonnement avancé réussit mieux qu'une configuration antérieure sur un petit ensemble fictif, mais ne démontre pas une supériorité sur un moteur déterministe. Aucun gain d'apprentissage n'est établi. Les résultats négatifs sont aussi utiles que les résultats positifs.
 
