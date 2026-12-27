@@ -2,7 +2,7 @@
 
 **Projet de recherche et de développement pédagogique porté par Pierre ADOLPH, professeur de mathématiques en lycée et créateur de MathAD.**
 
-[Découvrir MathAD](https://mathad.fr) · [Charte pédagogique](CHARTE.md) · [Protocole](PROTOCOLE.md) · [Premiers résultats](RESULTATS.md) · [Exemple didactique](EXEMPLE.md) · [Contribuer](CONTRIBUTING.md)
+[Découvrir MathAD](https://www.mathad.fr/) · [L’erreur comme levier d’apprentissage](https://www.mathad.fr/recherche/) · [Charte pédagogique](CHARTE.md) · [Protocole](PROTOCOLE.md) · [Premiers résultats](RESULTATS.md) · [Exemple didactique](EXEMPLE.md) · [Contribuer](CONTRIBUTING.md)
 
 ## Pourquoi ce projet ?
 
@@ -86,7 +86,7 @@ Le projet est en phase expérimentale, sans données réelles d'élèves dans le
 
 Les développements engagés portent également sur la cartographie des compétences du collège au lycée, la validation des réponses construites, les modèles de maîtrise, les recommandations personnalisées, les prototypes de tableaux de bord et les mécanismes de sauvegarde locale facultative.
 
-Ces travaux présentent des degrés de maturité différents. Le parcours personnalisé du cycle 4 reste en développement et en cours de validation. Les fonctionnalités envisagées ne doivent pas être confondues avec celles effectivement disponibles sur MathAD.
+Ces travaux présentent des degrés de maturité différents. Les parcours de cycle 4, de seconde et de première spécialité sont accessibles en version bêta depuis [l’accueil de MathAD](https://www.mathad.fr/). En seconde et en première spécialité, l’enregistrement des progrès est facultatif et local. Les réponses et résultats de ces parcours ne sont pas transmis à l’enseignant. Les fonctionnalités envisagées ne doivent pas être confondues avec celles effectivement disponibles sur MathAD.
 
 ## Une démarche expérimentale
 
