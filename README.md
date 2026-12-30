@@ -88,6 +88,14 @@ Les développements engagés portent également sur la cartographie des compéte
 
 Ces travaux présentent des degrés de maturité différents. Les parcours de cycle 4, de seconde et de première spécialité sont accessibles en version bêta depuis [l’accueil de MathAD](https://www.mathad.fr/). En seconde et en première spécialité, l’enregistrement des progrès est facultatif et local. Les réponses et résultats de ces parcours ne sont pas transmis à l’enseignant. Les fonctionnalités envisagées ne doivent pas être confondues avec celles effectivement disponibles sur MathAD.
 
+### Deux exemples dans le parcours de seconde
+
+Le [parcours de seconde](https://www.mathad.fr/beta/seconde/) propose 146 compétences réparties en 11 chapitres. L’élève peut y travailler gratuitement, sans compte. Pour certaines réponses courtes, le moteur repère une erreur possible, propose de vérifier une étape et réexamine la réponse après modification.
+
+Dans [l’atelier sur les puissances](https://www.mathad.fr/beta/seconde/atelier#theme=s2-power-negative), imaginons qu’un élève réponde $-4$ pour $2^{-2}$. Sa réponse coïncide avec $-2^2$. Cette observation suggère une confusion entre opposé et inverse, sans permettre de conclure sur sa démarche. L’atelier lui demande d’abord si un exposant négatif entraîne nécessairement un résultat négatif. Le premier indice porte sur le signe de la puissance. Le deuxième rappelle que $a^{-n}=\frac{1}{a^n}$ pour tout réel $a\ne 0$ et tout entier naturel non nul $n$.
+
+Pour le carré d’une différence, la réponse $x^2-4x-4$ à la consigne « Développe et réduis $(x-2)^2$ » donne un autre exemple. Les deux premiers termes sont justes. L’aide attire l’attention sur le signe de $b^2$ dans l’identité remarquable, sans supposer que l’élève a mal calculé le carré de $2$.
+
 ## Une démarche expérimentale
 
 La démarche distingue plusieurs niveaux de validation :
